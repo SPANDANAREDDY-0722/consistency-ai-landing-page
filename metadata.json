@@ -1,0 +1,6 @@
+{
+  "name": "Consistency.AI",
+  "description": "A structured learning journey in Python, Data Structures and Algorithms, designed to strengthen your programming foundations and problem-solving skills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
